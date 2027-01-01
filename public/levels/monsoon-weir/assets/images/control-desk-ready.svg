@@ -86,8 +86,8 @@
 </defs>
   <circle cx="320" cy="635" r="155" fill="url(#amberGlow)" opacity="0.48"/>
   <circle cx="1280" cy="635" r="155" fill="url(#tealGlow)" opacity="0.48"/>
-  <circle cx="800" cy="772" r="145" fill="url(#tealGlow)" opacity="0.42"/>
-  <rect x="566" y="512" width="468" height="156" rx="12" fill="#213b36" stroke="#8df7e6" stroke-width="7"/>
-  <text x="800" y="592" text-anchor="middle" fill="#defff9" font-family="serif" font-size="24" letter-spacing="3">RECORD ASSEMBLED</text>
-  <text x="800" y="628" text-anchor="middle" fill="#a8e8de" font-family="serif" font-size="17">Choose how dawn finds the weir</text>
+  <circle cx="800" cy="696" r="145" fill="url(#tealGlow)" opacity="0.42"/>
+  <rect x="566" y="486" width="468" height="130" rx="12" fill="#213b36" stroke="#8df7e6" stroke-width="7"/>
+  <text x="800" y="546" text-anchor="middle" fill="#defff9" font-family="serif" font-size="24" letter-spacing="3">RECORD ASSEMBLED</text>
+  <text x="800" y="582" text-anchor="middle" fill="#a8e8de" font-family="serif" font-size="17">Choose how dawn finds the weir</text>
 </svg>
