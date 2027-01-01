@@ -12,7 +12,16 @@
   "intro": "Rain hammers the shutters of Estuary Weir No. 4. In four hours, District Inspector Meera Rao arrives by launch to sign the decommissioning papers. Retiring keeper Hari Menon left the gate unlocked—and two tide books that cannot both be true.",
   "contentNote": "Storm tension and a moral dilemma about flood risk and whistleblowing. No gore or jump scares.",
   "audio": {
-    "ambience": []
+    "ambience": [
+      {
+        "src": "assets/audio/monsoon-rain.wav",
+        "volume": 0.36
+      },
+      {
+        "src": "assets/audio/weir-hum.wav",
+        "volume": 0.16
+      }
+    ]
   },
   "flags": {
     "read_shift_note": false,
@@ -519,6 +528,11 @@
         {
           "type": "showDialogue",
           "text": "The amber beam strikes the sensor. A heavy bolt slides back on the Gauge Room door."
+        },
+        {
+          "type": "playSound",
+          "src": "assets/audio/radio-chime.wav",
+          "volume": 0.48
         }
       ]
     },
@@ -599,6 +613,11 @@
         {
           "type": "showDialogue",
           "text": "The drawer slides open, revealing the Official Canal Log."
+        },
+        {
+          "type": "playSound",
+          "src": "assets/audio/brass-latch.wav",
+          "volume": 0.62
         }
       ]
     },
@@ -769,6 +788,11 @@
         {
           "type": "showDialogue",
           "text": "The transceiver lights up. Dev Kulkarni’s ferry is nearing the outer sandbar—do you warn him or keep radio silence?"
+        },
+        {
+          "type": "playSound",
+          "src": "assets/audio/radio-chime.wav",
+          "volume": 0.55
         }
       ]
     },
@@ -815,6 +839,11 @@
         {
           "type": "showDialogue",
           "text": "The surge level settles cleanly at step 7. Now check the culvert grating with your lit lantern."
+        },
+        {
+          "type": "playSound",
+          "src": "assets/audio/brass-latch.wav",
+          "volume": 0.62
         }
       ]
     },
@@ -945,6 +974,11 @@
         {
           "type": "showDialogue",
           "text": "Inside lie the Shadow Tide Ledger and the Master Weir Key. Head to the Control Desk before the launch sounds."
+        },
+        {
+          "type": "playSound",
+          "src": "assets/audio/brass-latch.wav",
+          "volume": 0.62
         }
       ]
     },

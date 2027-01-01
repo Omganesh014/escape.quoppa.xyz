@@ -1,10 +1,10 @@
 The Monsoon Weir, by Omganesh Matiwade
 
 Made with an AI tool: Antigravity (Gemini), by Google Deepmind. It helped write the story and
-puzzles, generated the procedural vector SVG artwork and cover WebP, and built level.json.
-No existing art, music, characters, or recordings were used.
+puzzles, generated the procedural vector SVG artwork, cover WebP, synthesized WAV ambience and
+sound effects, and built level.json. No existing art, music, characters, or recordings were used.
 
-All artwork in this room is original procedural vector graphics released under CC0:
+All artwork and audio in this room are original procedural creations released under CC0:
 https://creativecommons.org/publicdomain/zero/1.0/
 
 Images (original procedural SVGs & cover WebP via sharp, zero scripts):
@@ -40,3 +40,9 @@ Images (original procedural SVGs & cover WebP via sharp, zero scripts):
   assets/images/items/brass-pin.svg
   assets/images/items/calibrated-weight.svg
   assets/images/items/weir-key.svg
+
+Audio (original Python-synthesized WAV loops and cues, zero external samples):
+  assets/audio/monsoon-rain.wav
+  assets/audio/weir-hum.wav
+  assets/audio/radio-chime.wav
+  assets/audio/brass-latch.wav

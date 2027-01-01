@@ -2,53 +2,97 @@
   
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#071019"/>
-    <stop offset="55%" stop-color="#112436"/>
-    <stop offset="100%" stop-color="#1c3547"/>
+    <stop offset="0%" stop-color="#050c14"/>
+    <stop offset="48%" stop-color="#0f2335"/>
+    <stop offset="100%" stop-color="#1f3b4f"/>
   </linearGradient>
   <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#1b262d"/>
-    <stop offset="100%" stop-color="#0e161b"/>
+    <stop offset="0%" stop-color="#223039"/>
+    <stop offset="55%" stop-color="#162127"/>
+    <stop offset="100%" stop-color="#0c1317"/>
   </linearGradient>
   <linearGradient id="wallWarm" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#28231e"/>
-    <stop offset="100%" stop-color="#13100d"/>
+    <stop offset="0%" stop-color="#332b24"/>
+    <stop offset="55%" stop-color="#211c17"/>
+    <stop offset="100%" stop-color="#120f0c"/>
   </linearGradient>
   <linearGradient id="concrete" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#263138"/>
-    <stop offset="100%" stop-color="#10181d"/>
+    <stop offset="0%" stop-color="#2d3b43"/>
+    <stop offset="60%" stop-color="#1b252b"/>
+    <stop offset="100%" stop-color="#0e1418"/>
   </linearGradient>
-  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#0c3240"/>
-    <stop offset="100%" stop-color="#05171f"/>
+  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#4e616d"/>
+    <stop offset="45%" stop-color="#2b3840"/>
+    <stop offset="100%" stop-color="#161f24"/>
+  </linearGradient>
+  <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5d7480"/>
+    <stop offset="30%" stop-color="#354650"/>
+    <stop offset="80%" stop-color="#182228"/>
+    <stop offset="100%" stop-color="#0e151a"/>
+  </linearGradient>
+  <linearGradient id="pipeV" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#5d7480"/>
+    <stop offset="30%" stop-color="#354650"/>
+    <stop offset="85%" stop-color="#151f24"/>
+    <stop offset="100%" stop-color="#0d1317"/>
   </linearGradient>
   <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#f0c869"/>
-    <stop offset="50%" stop-color="#b58129"/>
-    <stop offset="100%" stop-color="#694612"/>
+    <stop offset="0%" stop-color="#f7d883"/>
+    <stop offset="40%" stop-color="#c99335"/>
+    <stop offset="78%" stop-color="#875c18"/>
+    <stop offset="100%" stop-color="#54360a"/>
   </linearGradient>
   <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#533722"/>
-    <stop offset="100%" stop-color="#27180e"/>
+    <stop offset="0%" stop-color="#614027"/>
+    <stop offset="50%" stop-color="#422a18"/>
+    <stop offset="100%" stop-color="#24160c"/>
+  </linearGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f2e6c8"/>
+    <stop offset="100%" stop-color="#cfb989"/>
+  </linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#165163"/>
+    <stop offset="40%" stop-color="#0c3442"/>
+    <stop offset="100%" stop-color="#04151c"/>
+  </linearGradient>
+  <linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffdd8c" stop-opacity="0.30"/>
+    <stop offset="100%" stop-color="#e39d2f" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.85"/>
-    <stop offset="45%" stop-color="#e39d2f" stop-opacity="0.35"/>
+    <stop offset="0%" stop-color="#ffe6a8" stop-opacity="0.88"/>
+    <stop offset="40%" stop-color="#e39d2f" stop-opacity="0.34"/>
     <stop offset="100%" stop-color="#e39d2f" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#7ef2e2" stop-opacity="0.75"/>
-    <stop offset="50%" stop-color="#2a9d92" stop-opacity="0.25"/>
+    <stop offset="0%" stop-color="#9cf7eb" stop-opacity="0.78"/>
+    <stop offset="45%" stop-color="#2ea69b" stop-opacity="0.28"/>
     <stop offset="100%" stop-color="#0f4742" stop-opacity="0"/>
   </radialGradient>
+  <radialGradient id="vignette" cx="50%" cy="50%" r="65%">
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#020609" stop-opacity="0.62"/>
+  </radialGradient>
+  <linearGradient id="dampStain" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0b151a" stop-opacity="0.58"/>
+    <stop offset="100%" stop-color="#0b151a" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="winGate"><rect x="528" y="138" width="544" height="294"/></clipPath>
+  <clipPath id="winRadio"><rect x="178" y="158" width="1244" height="314"/></clipPath>
+  <clipPath id="winDesk"><rect x="148" y="98" width="1304" height="344"/></clipPath>
 </defs>
-  <rect width="1600" height="900" fill="#141b20"/>
-  <rect x="190" y="120" width="1220" height="660" rx="16" fill="#202a31" stroke="#627885" stroke-width="12"/>
-  <rect x="260" y="200" width="600" height="220" rx="10" fill="#0d1b1e" stroke="#47a89d" stroke-width="6"/>
-  <circle cx="560" cy="310" r="140" fill="url(#tealGlow)" opacity="0.45"/>
-  <text x="560" y="320" text-anchor="middle" fill="#7ef2e2" font-family="monospace" font-size="48" letter-spacing="8">4826 kHz</text>
-  <text x="560" y="382" text-anchor="middle" fill="#9cc5c0" font-family="serif" font-size="20" letter-spacing="2">DAWN-WATCH CHANNEL</text>
-  <rect x="930" y="200" width="400" height="460" rx="12" fill="#2d3942" stroke="#8aa0ad" stroke-width="6"/>
-  <text x="1130" y="268" text-anchor="middle" fill="#e6eef2" font-family="serif" font-size="26" letter-spacing="2">CALL KEYPAD</text>
-  <rect x="990" y="330" width="280" height="260" rx="10" fill="#161f26" stroke="#b58129" stroke-width="4"/>
+  <rect width="1600" height="900" fill="#11181c"/>
+  <rect x="184" y="114" width="1232" height="672" rx="18" fill="url(#steel)" stroke="#708794" stroke-width="14"/>
+  <circle cx="214" cy="144" r="7.2" fill="#0a0e12" opacity="0.55"/><circle cx="214" cy="144" r="6" fill="#9cb0ba"/><circle cx="212.32" cy="142.32" r="2.0999999999999996" fill="#fff3c7" opacity="0.8"/><circle cx="1386" cy="144" r="7.2" fill="#0a0e12" opacity="0.55"/><circle cx="1386" cy="144" r="6" fill="#9cb0ba"/><circle cx="1384.32" cy="142.32" r="2.0999999999999996" fill="#fff3c7" opacity="0.8"/><circle cx="214" cy="756" r="7.2" fill="#0a0e12" opacity="0.55"/><circle cx="214" cy="756" r="6" fill="#9cb0ba"/><circle cx="212.32" cy="754.32" r="2.0999999999999996" fill="#fff3c7" opacity="0.8"/><circle cx="1386" cy="756" r="7.2" fill="#0a0e12" opacity="0.55"/><circle cx="1386" cy="756" r="6" fill="#9cb0ba"/><circle cx="1384.32" cy="754.32" r="2.0999999999999996" fill="#fff3c7" opacity="0.8"/>
+  <rect x="256" y="196" width="608" height="228" rx="10" fill="#0b181b" stroke="#47a89d" stroke-width="7"/>
+  <circle cx="560" cy="310" r="155" fill="url(#tealGlow)" opacity="0.48"/>
+  <text x="560" y="320" text-anchor="middle" fill="#8ef7e8" font-family="monospace" font-size="48" letter-spacing="8">4826 kHz</text>
+  <text x="560" y="384" text-anchor="middle" fill="#a6ccc7" font-family="serif" font-size="20" letter-spacing="2">DAWN-WATCH CHANNEL</text>
+  <rect x="926" y="196" width="408" height="468" rx="12" fill="#28353d" stroke="url(#brass)" stroke-width="7"/>
+  <text x="1130" y="268" text-anchor="middle" fill="#eef4f7" font-family="serif" font-size="26" letter-spacing="2">CALL KEYPAD</text>
+  <rect x="986" y="326" width="288" height="268" rx="10" fill="#141d24" stroke="#c99335" stroke-width="4"/>
+  <rect width="1600" height="900" fill="url(#vignette)"/>
 </svg>
