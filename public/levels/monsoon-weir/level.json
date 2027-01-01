@@ -958,7 +958,7 @@
       "mode": "numeric",
       "finish": "brass",
       "solution": "1294",
-      "prompt": "Enter the 4-digit code stamped across the calibrated weight.",
+      "prompt": "Enter the 4-digit code from the silt tag and brass pin (or combine them in your satchel first).",
       "onSolve": [
         {
           "type": "setFlag",
@@ -2570,27 +2570,11 @@
           "rules": [
             {
               "id": "r_lb_ok",
-              "when": [
-                {
-                  "type": "flagEquals",
-                  "flag": "has_lockbox_clue",
-                  "value": true
-                }
-              ],
+              "when": [],
               "then": [
                 {
                   "type": "openPuzzle",
                   "puzzleId": "p_lockbox_keypad"
-                }
-              ]
-            },
-            {
-              "id": "r_lb_wait",
-              "when": [],
-              "then": [
-                {
-                  "type": "showDialogue",
-                  "text": "A 4-digit brass lock. Combine the silt tag and brass pin from the culvert to read the code."
                 }
               ]
             }
