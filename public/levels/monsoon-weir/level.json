@@ -773,7 +773,7 @@
         },
         {
           "type": "showDialogue",
-          "text": "Static clears into a crisp carrier tone: dawn-watch frequency 4826 kHz."
+          "text": "Static clears into a crisp carrier tone. Match the four echo voices against the brass code table beside the keypad."
         }
       ]
     },
@@ -3225,6 +3225,11 @@
           "type": "flagEquals",
           "flag": "culvert_searched",
           "value": true
+        },
+        {
+          "type": "flagEquals",
+          "flag": "lockbox_open",
+          "value": false
         }
       ],
       "nudgeText": "Two brass pieces from the culvert share a notched seam.",
