@@ -45,7 +45,8 @@
     "ending_choice": "",
     "ch2_started": false,
     "ch3_started": false,
-    "ch4_started": false
+    "ch4_started": false,
+    "lantern_fixed": false
   },
   "items": [
     {
@@ -139,6 +140,11 @@
         {
           "type": "addClue",
           "clueId": "c_lantern_ready"
+        },
+        {
+          "type": "setFlag",
+          "flag": "lantern_fixed",
+          "value": true
         }
       ]
     },
@@ -283,7 +289,7 @@
       {
         "id": "c_two_ledgers",
         "title": "Margin note inside the Almanac",
-        "text": "Hari scribbled the cylinder mark in order: Moon, Anchor, Fish, Sun. Below it, the five silt-survey years run from 1994 up to 2026.",
+        "text": "Cylinder riddle: tide-puller (Moon), mooring hook (Anchor), lower-weir swimmers (Fish), dawn launch light (Sun). Storm order: Cyclone I, Dry Crest, North Break, Silt Surge, Last Watch.",
         "personId": "hari_menon",
         "said": true
       },
@@ -295,7 +301,7 @@
       {
         "id": "c_buoy_freq",
         "title": "Buoy chime frequency decoded",
-        "text": "The harbor buoy chimes in order: Deep, High, Mid, Bell, Deep. It unlocks the dawn-watch channel: 4826 kHz."
+        "text": "The echo trace matched: Deep (4), High (8), Mid (2), Bell (6), Deep (4). Use the brass code table beside the transceiver keypad for the first four chimes."
       },
       {
         "id": "c_dev_warned",
@@ -543,12 +549,12 @@
       "style": "parchment",
       "pages": [
         {
-          "heading": "CYLINDER COMBINATION — PENCILLED IN",
-          "body": "Four engravings unlock the Brass Tide Gauge drawer:\n\n  1. MOON   — high spring crest\n  2. ANCHOR — mooring slack\n  3. FISH   — downstream weir gate\n  4. SUN    — dawn launch inspection"
+          "heading": "CYLINDER RIDDLE — HARI’S MARGIN NOTE",
+          "body": "Four marks unlock the Brass Tide-Gauge drawer:\n\n  1. First, the silver tide-puller that lifts the spring crest.\n  2. Next, the iron hook dropped at mooring slack.\n  3. Then, the silver swimmers spared below the weir.\n  4. Last, the rising light of the Inspector’s dawn launch."
         },
         {
-          "heading": "SILT SURVEY PLATE ORDER",
-          "body": "Sort the five brass plates left to right from earliest survey to this cyclone:\n\n  1994  →  18 ft canal bed\n  2001  →  15 ft canal bed\n  2009  →  12 ft canal bed\n  2016  →   9 ft canal bed\n  2026  →   6 ft canal bed"
+          "heading": "TWENTY-YEAR STORM NAMES (EARLIEST TO LATEST)",
+          "body": "Cross-check the five storm surveys in order:\n\n  1994 — Cyclone I\n  2001 — Dry Crest\n  2009 — North Break\n  2016 — Silt Surge\n  2026 — Last Watch\n\nNotice each decade the canal lost three feet — the Official Log hides why."
         }
       ],
       "onSolve": [
@@ -625,34 +631,34 @@
       "id": "p_tide_ledger_place",
       "type": "place",
       "title": "Silt-Depth Survey Rack",
-      "prompt": "Place all five survey plates in chronological order from 1994 to 2026.",
+      "prompt": "Match all five unmarked storm plates to chronological order using the Almanac.",
       "notes": [
-        "Each decade the canal lost three feet of clearance.",
-        "Earliest year starts at slot 1 (18 ft).",
-        "Current cyclone year sits at slot 5 (6 ft)."
+        "Order earliest storm (1994) to tonight (2026).",
+        "Cross-check the storm names from Hari’s Almanac.",
+        "Each decade the canal bed lost 3 ft of depth."
       ],
       "showScore": true,
       "wrongText": "A survey plate clanks out of order.",
       "pieces": [
         {
           "id": "pl_1994",
-          "label": "1994 — 18 ft"
+          "label": "Cyclone I — 18 ft"
         },
         {
           "id": "pl_2001",
-          "label": "2001 — 15 ft"
+          "label": "Dry Crest — 15 ft"
         },
         {
           "id": "pl_2009",
-          "label": "2009 — 12 ft"
+          "label": "North Break — 12 ft"
         },
         {
           "id": "pl_2016",
-          "label": "2016 — 9 ft"
+          "label": "Silt Surge — 9 ft"
         },
         {
           "id": "pl_2026",
-          "label": "2026 — 6 ft"
+          "label": "Last Watch — 6 ft"
         }
       ],
       "places": [
@@ -721,7 +727,7 @@
       "id": "p_radio_tones",
       "type": "tones",
       "title": "Outer Harbor Buoy Chimes",
-      "prompt": "Match the five-chime call pattern posted on the wall chart (watch the pillar thickness and ripples).",
+      "prompt": "Match the five-bar echo trace posted in the Radio Loft (ripple rings show pitch).",
       "pillars": [
         {
           "id": "deep",
@@ -778,7 +784,7 @@
       "mode": "numeric",
       "finish": "steel",
       "solution": "4826",
-      "prompt": "Enter the 4-digit dawn-watch channel frequency.",
+      "prompt": "Translate the first four buoy chimes using the brass code table.",
       "onSolve": [
         {
           "type": "setFlag",
@@ -807,22 +813,22 @@
       "gates": [
         {
           "id": "intake",
-          "label": "Main Intake (+5)",
+          "label": "Main Intake",
           "change": 5
         },
         {
           "id": "side",
-          "label": "Side Weir (+3)",
+          "label": "Side Weir",
           "change": 3
         },
         {
           "id": "drain",
-          "label": "Drain Cut (-4)",
+          "label": "Drain Cut",
           "change": -4
         },
         {
           "id": "bleed",
-          "label": "Bypass Bleed (-2)",
+          "label": "Bypass Bleed",
           "change": -2
         }
       ],
@@ -1611,6 +1617,10 @@
                   "type": "flagEquals",
                   "flag": "silt_sorted",
                   "value": true
+                },
+                {
+                  "type": "hasItem",
+                  "itemId": "official_log"
                 }
               ],
               "then": [
@@ -1621,12 +1631,28 @@
               ]
             },
             {
+              "id": "r_radio_need_log",
+              "when": [
+                {
+                  "type": "flagEquals",
+                  "flag": "silt_sorted",
+                  "value": true
+                }
+              ],
+              "then": [
+                {
+                  "type": "showDialogue",
+                  "text": "Unlock the Brass Tide-Gauge Cylinder and take the Official Canal Log first — you need both tide books."
+                }
+              ]
+            },
+            {
               "id": "r_radio_wait",
               "when": [],
               "then": [
                 {
                   "type": "showDialogue",
-                  "text": "The loft stairs key sits behind the silt-survey plates. Sort all five years first."
+                  "text": "Take the Official Canal Log from the Tide-Gauge Cylinder and sort all five storm survey plates first."
                 }
               ]
             }
@@ -2725,11 +2751,31 @@
           "rules": [
             {
               "id": "r_ev",
-              "when": [],
+              "when": [
+                {
+                  "type": "hasItem",
+                  "itemId": "official_log"
+                },
+                {
+                  "type": "flagEquals",
+                  "flag": "lockbox_open",
+                  "value": true
+                }
+              ],
               "then": [
                 {
                   "type": "openPuzzle",
                   "puzzleId": "p_final_place"
+                }
+              ]
+            },
+            {
+              "id": "r_ev_wait",
+              "when": [],
+              "then": [
+                {
+                  "type": "showDialogue",
+                  "text": "You need both the Official Canal Log (Gauge Room cylinder) and Hari’s Shadow Ledger (lockbox) before assembling the record."
                 }
               ]
             }
@@ -3051,11 +3097,50 @@
   },
   "hints": [
     {
-      "id": "h_1_lantern",
-      "requiredFlagNotSet": "beacon_lit",
+      "id": "h_1a_lantern",
+      "requiredFlagNotSet": "found_lantern",
       "when": [],
-      "nudgeText": "Read Hari's note on the pegboard, take the lantern, and search the breaker bench tray for a 15A fuse.",
-      "explicitSolutionText": "Click the lantern hook, inspect the Breaker Bench, find the 15A Brass Fuse, Rain-Hood Key, and Tide Chalk. Combine the lantern and fuse, then click the mirror track and turn the mirrors so the beam goes down from (2,1), right from (2,3), up from (4,3), and right from (4,2) into the Sensor."
+      "nudgeText": "Something brass hangs right beside Hari’s shift notice on the Gatehouse pegboard.",
+      "explicitSolutionText": "Read the shift notice if you like, then click the Keeper’s Lantern hanging on the pegboard hook to pick it up."
+    },
+    {
+      "id": "h_1b_bench",
+      "requiredFlagNotSet": "bench_cleared",
+      "when": [
+        {
+          "type": "flagEquals",
+          "flag": "found_lantern",
+          "value": true
+        }
+      ],
+      "nudgeText": "The lantern needs a replacement 15A fuse. Check the workbench below the storm window.",
+      "explicitSolutionText": "Click the Breaker Bench, open the tray, and click the 15A Brass Fuse, Rain-Hood Key, and Tide Chalk."
+    },
+    {
+      "id": "h_1c_combine",
+      "requiredFlagNotSet": "lantern_fixed",
+      "when": [
+        {
+          "type": "flagEquals",
+          "flag": "bench_cleared",
+          "value": true
+        }
+      ],
+      "nudgeText": "You now have both a blown lantern and a 15A fuse in your satchel.",
+      "explicitSolutionText": "Drag the Keeper’s Lantern onto the 15A Brass Fuse (or tap one then the other) to craft the Lit Storm Lantern."
+    },
+    {
+      "id": "h_1d_mirrors",
+      "requiredFlagNotSet": "beacon_lit",
+      "when": [
+        {
+          "type": "flagEquals",
+          "flag": "lantern_fixed",
+          "value": true
+        }
+      ],
+      "nudgeText": "Step back to the Gatehouse and open the mirror rack on the right edge of the workbench.",
+      "explicitSolutionText": "Open the Beacon Mirror Track and click mirrors m1, m2, m3, and m4 once each so the beam wraps around the pillars to the Sensor."
     },
     {
       "id": "h_2_gauge",
@@ -3067,8 +3152,8 @@
           "value": true
         }
       ],
-      "nudgeText": "Read the Tide Almanac on the lectern inside the Gauge Room for the four cylinder engravings.",
-      "explicitSolutionText": "Open the Brass Tide-Gauge Cylinder close-up and turn the four rings to: Moon, Anchor, Fish, Sun."
+      "nudgeText": "Read the Tide Almanac on the lectern inside the Gauge Room and match the four riddles to engravings on the brass cylinder.",
+      "explicitSolutionText": "Open the Brass Tide-Gauge Cylinder close-up and turn the rings to: Moon, Anchor, Fish, Sun."
     },
     {
       "id": "h_3_silt",
@@ -3080,12 +3165,12 @@
           "value": true
         }
       ],
-      "nudgeText": "Order the five silt-survey plates on the right wall from earliest year to latest.",
-      "explicitSolutionText": "Place them left to right: 1994 — 18 ft, 2001 — 15 ft, 2009 — 12 ft, 2016 — 9 ft, 2026 — 6 ft."
+      "nudgeText": "Cross-check the unmarked storm plates against Hari’s storm-name list in the Almanac (1994 to 2026).",
+      "explicitSolutionText": "Place them left to right: Cyclone I (18 ft), Dry Crest (15 ft), North Break (12 ft), Silt Surge (9 ft), Last Watch (6 ft)."
     },
     {
-      "id": "h_4_radio",
-      "requiredFlagNotSet": "radio_unlocked",
+      "id": "h_4a_tones",
+      "requiredFlagNotSet": "radio_tuned",
       "when": [
         {
           "type": "flagEquals",
@@ -3093,8 +3178,21 @@
           "value": true
         }
       ],
-      "nudgeText": "Match the five-chime buoy sequence printed on the Radio Loft chart, then enter the frequency on the steel keypad.",
-      "explicitSolutionText": "Strike the chimes in order: Deep, High, Mid, Bell, Deep. Then open the Transceiver Dial and enter 4826."
+      "nudgeText": "Look at the Buoy Echo Trace chart in the Radio Loft — each column’s ripple count matches a pillar’s pitch.",
+      "explicitSolutionText": "Strike the chimes in order: Deep (1 ripple), High (4), Mid (2), Bell (3), Deep (1)."
+    },
+    {
+      "id": "h_4b_keypad",
+      "requiredFlagNotSet": "radio_unlocked",
+      "when": [
+        {
+          "type": "flagEquals",
+          "flag": "radio_tuned",
+          "value": true
+        }
+      ],
+      "nudgeText": "Use the brass code table beneath the transceiver dial to translate the first four chimes into digits.",
+      "explicitSolutionText": "Deep = 4, High = 8, Mid = 2, Bell = 6 -> enter 4826 on the steel keypad."
     },
     {
       "id": "h_5_choice",
@@ -3106,8 +3204,8 @@
           "value": true
         }
       ],
-      "nudgeText": "Decide whether to warn ferry skipper Dev Kulkarni or keep radio silence.",
-      "explicitSolutionText": "Click either \"Warn ferry skipper Dev\" or \"Keep radio silence\" on the transceiver desk—both give the Valve Pit key and change the endings."
+      "nudgeText": "Choose whether to warn ferry skipper Dev Kulkarni or keep radio silence.",
+      "explicitSolutionText": "Click either \"Warn ferry skipper Dev\" or \"Keep radio silence\" on the transceiver desk — both give the Valve Pit key and alter every ending."
     },
     {
       "id": "h_6_sluice",
@@ -3119,12 +3217,12 @@
           "value": true
         }
       ],
-      "nudgeText": "Head to the Valve Pit and move the surge tank from step 3 to exact step 7 without overflowing (max 11).",
-      "explicitSolutionText": "Turn Main Intake (+5) to reach 8, Side Weir (+3) to reach 11, then Drain Cut (-4) to reach 7."
+      "nudgeText": "Move the Valve Pit surge tank from step 3 to exact step 7 without overflowing (max 11).",
+      "explicitSolutionText": "Turn Main Intake (+5 -> 8), Side Weir (+3 -> 11), then Drain Cut (-4 -> 7)."
     },
     {
-      "id": "h_7_culvert",
-      "requiredFlagNotSet": "has_lockbox_clue",
+      "id": "h_7a_culvert_search",
+      "requiredFlagNotSet": "culvert_searched",
       "when": [
         {
           "type": "flagEquals",
@@ -3132,8 +3230,21 @@
           "value": true
         }
       ],
-      "nudgeText": "Search the culvert grating debris and combine the two brass items you recover.",
-      "explicitSolutionText": "Find the Stamped Silt Tag, Spare Brass Pin, and Sana’s Letter. Combine Silt Tag + Brass Pin in your satchel to reveal 1294."
+      "nudgeText": "Inspect the drained culvert grating in the floor and search the silt debris.",
+      "explicitSolutionText": "Find the Stamped Silt Tag, Spare Brass Pin, and Sana’s Letter."
+    },
+    {
+      "id": "h_7b_combine_weight",
+      "requiredFlagNotSet": "has_lockbox_clue",
+      "when": [
+        {
+          "type": "flagEquals",
+          "flag": "culvert_searched",
+          "value": true
+        }
+      ],
+      "nudgeText": "Two brass pieces from the culvert share a notched seam.",
+      "explicitSolutionText": "Combine the Stamped Silt Tag (12 ft) with the Spare Brass Pin (1994) in your satchel to stamp 1294."
     },
     {
       "id": "h_8_lockbox",
@@ -3145,7 +3256,7 @@
           "value": true
         }
       ],
-      "nudgeText": "Go to Keeper’s Quarters and unlock Hari’s brass lockbox with the number from the calibrated weight.",
+      "nudgeText": "Use the 4-digit stamp from the calibrated weight on Hari’s lockbox in Keeper’s Quarters.",
       "explicitSolutionText": "Click the lockbox and enter 1294."
     },
     {
@@ -3158,8 +3269,8 @@
           "value": true
         }
       ],
-      "nudgeText": "Move to the Control Desk and seat the Official Log, Shadow Ledger, and Master Weir Key into their matching bays.",
-      "explicitSolutionText": "Place Official Canal Log in Archive Bay, Shadow Tide Ledger in Shadow Bay, and Master Weir Key in Bypass Slot. Then pull whichever of the three ending levers fits your conscience."
+      "nudgeText": "At the Control Desk, seat both logs and the override key into their matching bays.",
+      "explicitSolutionText": "Place Official Canal Log in Archive Bay, Shadow Tide Ledger in Shadow Bay, and Master Weir Key in Bypass Slot. Then pull one of the three ending levers."
     }
   ],
   "victory": {
