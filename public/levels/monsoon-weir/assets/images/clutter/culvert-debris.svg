@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#071019"/>
+    <stop offset="55%" stop-color="#112436"/>
+    <stop offset="100%" stop-color="#1c3547"/>
+  </linearGradient>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1b262d"/>
+    <stop offset="100%" stop-color="#0e161b"/>
+  </linearGradient>
+  <linearGradient id="wallWarm" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#28231e"/>
+    <stop offset="100%" stop-color="#13100d"/>
+  </linearGradient>
+  <linearGradient id="concrete" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#263138"/>
+    <stop offset="100%" stop-color="#10181d"/>
+  </linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0c3240"/>
+    <stop offset="100%" stop-color="#05171f"/>
+  </linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f0c869"/>
+    <stop offset="50%" stop-color="#b58129"/>
+    <stop offset="100%" stop-color="#694612"/>
+  </linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#533722"/>
+    <stop offset="100%" stop-color="#27180e"/>
+  </linearGradient>
+  <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.85"/>
+    <stop offset="45%" stop-color="#e39d2f" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#e39d2f" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#7ef2e2" stop-opacity="0.75"/>
+    <stop offset="50%" stop-color="#2a9d92" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="#0f4742" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+  <rect width="1280" height="720" fill="#141e24"/>
+  <circle cx="640" cy="360" r="540" fill="url(#amberGlow)" opacity="0.4"/>
+  <!-- Silt mounds & driftwood -->
+  <ellipse cx="320" cy="540" rx="240" ry="90" fill="#2d2922"/>
+  <ellipse cx="960" cy="520" rx="220" ry="85" fill="#27241e"/>
+  <rect x="180" y="210" width="290" height="36" rx="8" fill="#4f3b26" transform="rotate(-12 320 228)"/>
+  <rect x="760" y="220" width="280" height="32" rx="8" fill="#453320" transform="rotate(9 900 236)"/>
+  <circle cx="640" cy="530" r="42" fill="#3a4a52"/>
+  <rect x="520" y="150" width="150" height="44" rx="6" fill="#2f3d44"/>
+  <!-- TARGET 1: Stamped Silt Tag (x=310..445, y=330..425) -->
+  <g transform="translate(320,340)">
+    <polygon points="0,12 108,12 124,42 108,72 0,72" fill="url(#brass)" stroke="#ffe599" stroke-width="4"/>
+    <circle cx="100" cy="42" r="7" fill="#1a1208"/>
+    <text x="48" y="50" text-anchor="middle" fill="#261705" font-size="24" font-family="monospace" font-weight="bold">12 ft</text>
+  </g>
+  <!-- TARGET 2: Spare Brass Pin (x=820..985, y=365..430) -->
+  <g transform="translate(835,380)">
+    <rect x="0" y="8" width="138" height="22" rx="9" fill="url(#brass)" stroke="#ffe599" stroke-width="3"/>
+    <circle cx="14" cy="19" r="16" fill="#f0c869" stroke="#5e4010" stroke-width="3"/>
+  </g>
+  <!-- TARGET 3: Sana's Waterproofed Letter (x=555..735, y=280..410) -->
+  <g transform="translate(565,295)">
+    <rect x="0" y="0" width="154" height="104" rx="6" fill="#ede1c0" stroke="#7d6238" stroke-width="4"/>
+    <polyline points="0,0 77,58 154,0" fill="none" stroke="#9e8150" stroke-width="4"/>
+    <circle cx="77" cy="58" r="14" fill="#9c2d23"/>
+  </g>
+</svg>

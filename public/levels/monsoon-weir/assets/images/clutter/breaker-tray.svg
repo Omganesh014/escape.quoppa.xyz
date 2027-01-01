@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#071019"/>
+    <stop offset="55%" stop-color="#112436"/>
+    <stop offset="100%" stop-color="#1c3547"/>
+  </linearGradient>
+  <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1b262d"/>
+    <stop offset="100%" stop-color="#0e161b"/>
+  </linearGradient>
+  <linearGradient id="wallWarm" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#28231e"/>
+    <stop offset="100%" stop-color="#13100d"/>
+  </linearGradient>
+  <linearGradient id="concrete" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#263138"/>
+    <stop offset="100%" stop-color="#10181d"/>
+  </linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0c3240"/>
+    <stop offset="100%" stop-color="#05171f"/>
+  </linearGradient>
+  <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f0c869"/>
+    <stop offset="50%" stop-color="#b58129"/>
+    <stop offset="100%" stop-color="#694612"/>
+  </linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#533722"/>
+    <stop offset="100%" stop-color="#27180e"/>
+  </linearGradient>
+  <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.85"/>
+    <stop offset="45%" stop-color="#e39d2f" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#e39d2f" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="tealGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#7ef2e2" stop-opacity="0.75"/>
+    <stop offset="50%" stop-color="#2a9d92" stop-opacity="0.25"/>
+    <stop offset="100%" stop-color="#0f4742" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+  <rect width="1280" height="720" fill="#2a1f16"/>
+  <rect x="36" y="36" width="1208" height="648" rx="18" fill="#3b2c1f" stroke="#785b3a" stroke-width="10"/>
+  <!-- Distractor wrenches, coils, bolts -->
+  <path d="M120 140 L310 210 L295 240 L105 170 Z" fill="#5e6a73" stroke="#2c353b" stroke-width="4"/>
+  <circle cx="112" cy="155" r="28" fill="#5e6a73" stroke="#2c353b" stroke-width="4"/>
+  <rect x="140" y="450" width="190" height="110" rx="12" fill="#242c30" stroke="#4f5f68" stroke-width="4"/>
+  <circle cx="235" cy="505" r="32" fill="#3f4d54"/>
+  <rect x="880" y="440" width="240" height="130" rx="8" fill="#4f3d2a" stroke="#2e2115" stroke-width="4"/>
+  <circle cx="520" cy="560" r="34" fill="#6b5233"/>
+  <circle cx="620" cy="520" r="26" fill="#4a555e"/>
+  <rect x="860" y="110" width="240" height="110" rx="8" fill="#28353d"/>
+  <line x1="890" y1="145" x2="1070" y2="145" stroke="#536d7a" stroke-width="8"/>
+  <line x1="890" y1="180" x2="1030" y2="180" stroke="#536d7a" stroke-width="8"/>
+  <!-- TARGET 1: Brass Fuse (center-top: x=460..630, y=170..255) -->
+  <g transform="translate(465,180)">
+    <rect x="20" y="10" width="110" height="44" rx="10" fill="url(#brass)" stroke="#ffe599" stroke-width="4"/>
+    <rect x="0" y="4" width="32" height="56" rx="5" fill="#e8b853" stroke="#54380c" stroke-width="3"/>
+    <rect x="118" y="4" width="32" height="56" rx="5" fill="#e8b853" stroke="#54380c" stroke-width="3"/>
+    <text x="75" y="38" text-anchor="middle" fill="#2b1b05" font-size="18" font-family="monospace" font-weight="bold">15A</text>
+  </g>
+  <!-- TARGET 2: Rain-hood Key (right-middle: x=930..1110, y=280..365) -->
+  <g transform="translate(945,295)">
+    <circle cx="34" cy="34" r="26" fill="none" stroke="#f0c869" stroke-width="10"/>
+    <rect x="56" y="27" width="96" height="14" rx="4" fill="#f0c869"/>
+    <rect x="118" y="41" width="14" height="22" fill="#f0c869"/>
+    <rect x="138" y="41" width="12" height="16" fill="#f0c869"/>
+  </g>
+  <!-- TARGET 3: Tide Chalk (left-middle: x=240..390, y=320..390) -->
+  <g transform="translate(245,332)">
+    <rect x="0" y="8" width="136" height="34" rx="12" fill="#f2efe4" stroke="#b5b0a1" stroke-width="3"/>
+    <rect x="20" y="10" width="34" height="30" fill="#d9cbb0" opacity="0.6"/>
+  </g>
+</svg>
