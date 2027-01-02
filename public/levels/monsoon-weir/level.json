@@ -6,7 +6,7 @@
   "description": "On the last cyclone night before decommissioning, you enter an aging coastal sluice station to reconcile two conflicting tide schedules. Warning a ferry skipper, balancing the storm pit, and deciding which ledger meets Inspector Meera Rao at dawn will each cost somebody dearly.",
   "author": "Omganesh Matiwade",
   "difficulty": "medium",
-  "estimatedMinutes": 45,
+  "estimatedMinutes": 20,
   "cover": "assets/images/cover.webp",
   "startView": "gatehouse",
   "intro": "Rain hammers the shutters of Estuary Weir No. 4. In four hours, District Inspector Meera Rao arrives by launch to sign the decommissioning papers. Retiring keeper Hari Menon left the gate unlocked—and two tide books that cannot both be true.",
