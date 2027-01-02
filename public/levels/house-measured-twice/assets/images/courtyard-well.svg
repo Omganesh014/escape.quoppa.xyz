@@ -56,7 +56,6 @@
         <rect x="0" y="0" width="1600" height="580" fill="url(#nightSky)"/>
         <circle cx="1270" cy="145" r="56" fill="#dce8f0" fill-opacity="0.82"/>
         <rect x="0" y="540" width="1600" height="360" fill="#232924"/>
-        <!-- Surrounding verandah arches -->
         <rect x="0" y="120" width="210" height="520" fill="#322d26" stroke="#181511" stroke-width="6"/>
         <rect x="1390" y="120" width="210" height="520" fill="#322d26" stroke="#181511" stroke-width="6"/>
         <rect x="210" y="120" width="1180" height="36" fill="url(#teakH)"/>
@@ -64,7 +63,6 @@
         <ellipse cx="800" cy="560" rx="250" ry="62" fill="#5d5c52" stroke="#2c2b26" stroke-width="8"/>
         <rect x="550" y="560" width="500" height="190" fill="#46453d" stroke="#262520" stroke-width="8"/>
         <ellipse cx="800" cy="560" rx="195" ry="42" fill="#0d1418" stroke="#36352e" stroke-width="6"/>
-        <!-- Well canopy posts & pulley beam -->
         <rect x="560" y="250" width="28" height="310" fill="url(#teak)"/>
         <rect x="1012" y="250" width="28" height="310" fill="url(#teak)"/>
         <rect x="520" y="232" width="560" height="28" fill="url(#teakH)"/>
@@ -73,6 +71,13 @@
         <!-- Plastered cistern wall on left side -->
         <rect x="235" y="340" width="240" height="205" fill="#9a9889" stroke="#4f4d44" stroke-width="5"/>
         <text x="355" y="450" text-anchor="middle" fill="#6f6d62" font-family="Georgia,serif" font-size="18">CISTERN</text>
+        <!-- Brass sluice valve gauge panel on right side -->
+        <rect x="1125" y="275" width="205" height="190" rx="10" fill="#282c2a" stroke="url(#brass)" stroke-width="6"/>
+        <circle cx="1175" cy="360" r="24" fill="#181c1a" stroke="url(#brass)" stroke-width="5"/>
+        <circle cx="1228" cy="360" r="24" fill="#181c1a" stroke="url(#brass)" stroke-width="5"/>
+        <circle cx="1281" cy="360" r="24" fill="#181c1a" stroke="url(#brass)" stroke-width="5"/>
+        <text x="1228" y="315" text-anchor="middle" fill="#e2c987" font-family="monospace" font-size="14">SLUICE GATES</text>
+        <text x="1228" y="438" text-anchor="middle" fill="#b7c6cf" font-family="monospace" font-size="13">TARGET: 4 FATHOMS</text>
         <!-- Rain ledger on stone ledge -->
         <rect x="1145" y="510" width="160" height="62" rx="4" fill="#cbbda0" stroke="#5b4930" stroke-width="3" transform="rotate(-5 1225 540)"/>
         <line x1="1165" y1="530" x2="1285" y2="520" stroke="#4f3d26" stroke-width="2"/>

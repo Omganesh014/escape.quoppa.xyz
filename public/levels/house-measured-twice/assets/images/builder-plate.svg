@@ -57,8 +57,9 @@
         <circle cx="800" cy="445" r="310" fill="none" stroke="#c8a256" stroke-width="10"/>
         <line x1="800" y1="135" x2="800" y2="755" stroke="#c8a256" stroke-width="6"/>
         <line x1="490" y1="445" x2="1110" y2="445" stroke="#c8a256" stroke-width="6"/>
-        <text x="800" y="330" text-anchor="middle" fill="#f0cf7b" font-family="Georgia,serif" font-size="88" letter-spacing="8">1941</text>
-        <text x="800" y="565" text-anchor="middle" fill="#e6d6b4" font-family="Georgia,serif" font-size="48" letter-spacing="6">ANNEX SEAL</text>
-        <text x="800" y="640" text-anchor="middle" fill="#d9be7f" font-family="monospace" font-size="32">DIGIT: 1</text>
+        <text x="800" y="325" text-anchor="middle" fill="#f0cf7b" font-family="Georgia,serif" font-size="88" letter-spacing="8">1941</text>
+        <text x="800" y="515" text-anchor="middle" fill="#e6d6b4" font-family="Georgia,serif" font-size="40" letter-spacing="5">ANNEX SEAL</text>
+        <text x="800" y="590" text-anchor="middle" fill="#d9be7f" font-family="monospace" font-size="30">DIGIT: 1</text>
+        <text x="800" y="655" text-anchor="middle" fill="#ffdfa0" font-family="monospace" font-size="26">LANDING: 1.1 m</text>
         <polygon points="800,155 776,205 824,205" fill="#f0cf7b"/>
         </svg>

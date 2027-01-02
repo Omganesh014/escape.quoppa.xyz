@@ -65,16 +65,16 @@
     <rect x="145" y="90" width="22" height="530" fill="url(#teak)"/>
     <rect x="1433" y="90" width="22" height="530" fill="url(#teak)"/>
     
-        <!-- Teak shelving unit -->
         <rect x="330" y="160" width="940" height="445" fill="#2c1b10" stroke="url(#teak)" stroke-width="18"/>
         <rect x="348" y="295" width="904" height="22" fill="url(#teakH)"/>
         <rect x="348" y="445" width="904" height="22" fill="url(#teakH)"/>
-        <!-- Glass pickle jars on top shelf -->
+        <!-- Glass pickle jars & brass canister on top shelf -->
         <g fill="#738b7d" fill-opacity="0.65" stroke="#2d3c34" stroke-width="3">
           <rect x="420" y="205" width="66" height="90" rx="8"/>
           <rect x="525" y="215" width="60" height="80" rx="8"/>
-          <rect x="1020" y="200" width="72" height="95" rx="8"/>
         </g>
+        <rect x="985" y="196" width="94" height="99" rx="10" fill="url(#brass)" stroke="#3e2c0f" stroke-width="4"/>
+        <text x="1032" y="253" text-anchor="middle" fill="#2b1b06" font-family="Georgia,serif" font-size="13" letter-spacing="1">PARTS</text>
         <!-- Brass map tube on bottom shelf -->
         <rect x="450" y="510" width="380" height="58" rx="22" fill="url(#brass)" stroke="#3e2c0f" stroke-width="5"/>
         <rect x="520" y="504" width="22" height="70" fill="#4f3711"/>

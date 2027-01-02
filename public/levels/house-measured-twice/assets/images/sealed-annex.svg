@@ -65,16 +65,27 @@
     <rect x="145" y="90" width="22" height="530" fill="url(#teak)"/>
     <rect x="1433" y="90" width="22" height="530" fill="url(#teak)"/>
     
-        <!-- Revealed brass hatch doorway behind cracked plaster -->
         <path d="M220 620 L220 205 Q320 140 420 205 L420 620 Z" fill="#18120c" stroke="url(#brass)" stroke-width="12"/>
+        <!-- Wax cylinder acoustic shelf on wall -->
+        <rect x="505" y="190" width="440" height="165" rx="8" fill="#251a10" stroke="url(#brass)" stroke-width="6"/>
+        <g fill="#5b4328" stroke="#c8a256" stroke-width="2">
+          <rect x="530" y="218" width="38" height="96" rx="6"/>
+          <rect x="582" y="218" width="38" height="96" rx="6"/>
+          <rect x="634" y="218" width="38" height="96" rx="6"/>
+          <rect x="686" y="218" width="38" height="96" rx="6"/>
+          <rect x="738" y="218" width="38" height="96" rx="6"/>
+          <rect x="790" y="218" width="38" height="96" rx="6"/>
+        </g>
+        <text x="725" y="340" text-anchor="middle" fill="#e6cf91" font-family="Georgia,serif" font-size="14" letter-spacing="2">MEENAKSHI · 1941–1952</text>
         <!-- Draftsman's inner desk & glowing survey ledger -->
         <rect x="570" y="420" width="600" height="205" fill="url(#teakH)" stroke="#1a1008" stroke-width="8"/>
         <rect x="650" y="388" width="240" height="48" fill="#e5d9b8" stroke="#85704a" stroke-width="4" transform="rotate(-3 770 412)"/>
         <text x="770" y="418" text-anchor="middle" fill="#4f3c20" font-family="Georgia,serif" font-size="18">TRUE PLAN · IX</text>
-        <!-- Folded brass transit instrument -->
-        <rect x="980" y="300" width="16" height="125" fill="url(#brass)"/>
-        <circle cx="988" cy="290" r="32" fill="#2b2116" stroke="url(#brass)" stroke-width="7"/>
-        <rect x="935" y="282" width="106" height="16" fill="url(#brass)"/>
+        <!-- Folded letter to council vs ledger seal stamp -->
+        <rect x="930" y="445" width="110" height="64" rx="4" fill="#d9cbb0" stroke="#705a39" stroke-width="3"/>
+        <text x="985" y="483" text-anchor="middle" fill="#5e2a22" font-family="monospace" font-size="13">WIRE</text>
+        <rect x="1055" y="445" width="90" height="64" rx="4" fill="#3a332b" stroke="url(#brass)" stroke-width="3"/>
+        <text x="1100" y="483" text-anchor="middle" fill="#f0cf7b" font-family="monospace" font-size="13">SEAL</text>
         <!-- Hidden service flue grate on right wall -->
         <rect x="1290" y="290" width="110" height="240" fill="#131618" stroke="#5f5848" stroke-width="8"/>
         <g stroke="#3c372d" stroke-width="5">

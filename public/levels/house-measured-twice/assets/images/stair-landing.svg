@@ -65,7 +65,6 @@
     <rect x="145" y="90" width="22" height="530" fill="url(#teak)"/>
     <rect x="1433" y="90" width="22" height="530" fill="url(#teak)"/>
     
-        <!-- Wooden staircase ascending right -->
         <g fill="url(#teakH)" stroke="#1b0e06" stroke-width="3">
           <rect x="960" y="560" width="440" height="48"/>
           <rect x="1020" y="512" width="380" height="48"/>
@@ -74,9 +73,11 @@
           <rect x="1200" y="368" width="200" height="48"/>
         </g>
         <line x1="955" y1="430" x2="1220" y2="230" stroke="url(#teak)" stroke-width="16"/>
-        <!-- Picture hook wall left -->
         <rect x="460" y="190" width="320" height="310" fill="none" stroke="#3c3c34" stroke-width="2" stroke-dasharray="6 6"/>
-        <!-- Small landing table -->
-        <rect x="240" y="500" width="160" height="120" fill="#2f1f13" stroke="url(#teak)" stroke-width="8"/>
+        <!-- Small landing table holding brass architect's seal medallion -->
+        <rect x="210" y="500" width="200" height="120" fill="#2f1f13" stroke="url(#teak)" stroke-width="8"/>
+        <ellipse cx="310" cy="492" rx="48" ry="20" fill="url(#brass)" stroke="#3e2c0f" stroke-width="4"/>
+        <ellipse cx="310" cy="492" rx="26" ry="10" fill="#2c2114" stroke="#f0cf7b" stroke-width="2"/>
+        <text x="310" y="560" text-anchor="middle" fill="#dfd2b0" font-family="Georgia,serif" font-size="13">SEAL</text>
         <rect x="0" y="0" width="1600" height="900" fill="url(#lampGlow)"/>
         </svg>

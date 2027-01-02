@@ -53,10 +53,10 @@
   <path d="M0 6 Q20 2 40 6 T80 6 M0 16 Q24 20 52 15 T80 17" stroke="#000" stroke-opacity="0.18" fill="none" stroke-width="1"/>
 </pattern>
 </defs>
-        <g transform="translate(1185,370) rotate(55)">
+        <g transform="translate(1140,370) rotate(55)">
           <rect x="-8" y="-34" width="16" height="44" rx="6" fill="url(#brass)" stroke="#1e1307" stroke-width="2"/>
           <circle cx="0" cy="-22" r="3" fill="#ff9f66"/>
         </g>
-        <circle cx="1185" cy="370" r="52" fill="#f0cf7b" fill-opacity="0.16"/>
-        <text x="1185" y="472" text-anchor="middle" fill="#ffcf75" font-family="monospace" font-size="17" font-weight="bold">SET TO 3</text>
+        <circle cx="1140" cy="370" r="52" fill="#f0cf7b" fill-opacity="0.16"/>
+        <text x="1140" y="472" text-anchor="middle" fill="#ffcf75" font-family="monospace" font-size="17" font-weight="bold">SET TO 3</text>
         </svg>

@@ -53,9 +53,9 @@
   <path d="M0 6 Q20 2 40 6 T80 6 M0 16 Q24 20 52 15 T80 17" stroke="#000" stroke-opacity="0.18" fill="none" stroke-width="1"/>
 </pattern>
 </defs>
-        <g transform="translate(1185,370) rotate(-135)">
+        <g transform="translate(1140,370) rotate(-135)">
           <rect x="-8" y="-34" width="16" height="44" rx="6" fill="url(#brass)" stroke="#1e1307" stroke-width="2"/>
           <circle cx="0" cy="-22" r="3" fill="#fff2c8"/>
         </g>
-        <text x="1185" y="472" text-anchor="middle" fill="#bdb197" font-family="monospace" font-size="15">OFF</text>
+        <text x="1140" y="472" text-anchor="middle" fill="#bdb197" font-family="monospace" font-size="15">OFF</text>
         </svg>

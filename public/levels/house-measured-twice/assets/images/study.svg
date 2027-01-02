@@ -72,6 +72,14 @@
           <rect x="302" y="196" width="44" height="76"/><rect x="360" y="185" width="36" height="87"/>
           <rect x="218" y="325" width="46" height="82"/><rect x="274" y="315" width="34" height="92"/>
         </g>
+        <!-- Spiral pocket notebook tucked on bookcase shelf -->
+        <rect x="348" y="340" width="120" height="70" rx="4" fill="#d9e0e5" stroke="#394c5b" stroke-width="3"/>
+        <line x1="365" y1="360" x2="450" y2="360" stroke="#2c4460" stroke-width="2"/>
+        <line x1="365" y1="378" x2="438" y2="378" stroke="#2c4460" stroke-width="2"/>
+        <!-- Acoustic oscillograph cabinet on upper shelf -->
+        <rect x="640" y="185" width="290" height="145" rx="8" fill="#202527" stroke="url(#brass)" stroke-width="6"/>
+        <path d="M675 262 Q710 212 745 262 T815 262 T885 262" stroke="#9be2b0" stroke-width="3" fill="none"/>
+        <text x="785" y="310" text-anchor="middle" fill="#dfd2b0" font-family="monospace" font-size="13">1941 CYLINDER DECK</text>
         <!-- Drafting desk -->
         <polygon points="575,455 1285,455 1370,695 490,695" fill="url(#teakH)" stroke="#1b0e06" stroke-width="6"/>
         <rect x="595" y="695" width="32" height="150" fill="#1e120a"/>

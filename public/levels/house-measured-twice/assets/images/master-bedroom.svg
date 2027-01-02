@@ -70,11 +70,17 @@
         <rect x="730" y="230" width="22" height="395" fill="url(#teak)"/>
         <rect x="255" y="455" width="480" height="145" rx="18" fill="#c7c0b0" stroke="#7c7668" stroke-width="4"/>
         <path d="M255 480 Q495 430 735 480" fill="none" stroke="#9b9485" stroke-width="3"/>
+        <!-- Meenakshi's leather-bound diary resting on the bed -->
+        <rect x="425" y="472" width="128" height="72" rx="6" fill="#5e2a22" stroke="url(#brass)" stroke-width="4" transform="rotate(-6 489 508)"/>
+        <text x="489" y="514" text-anchor="middle" fill="#f0cf7b" font-family="Georgia,serif" font-size="14" transform="rotate(-6 489 508)">DIARY</text>
         <!-- Packed wooden trunk on right -->
         <rect x="945" y="455" width="350" height="175" rx="8" fill="#3b2615" stroke="url(#brass)" stroke-width="8"/>
         <rect x="945" y="510" width="350" height="18" fill="url(#brass)"/>
         <rect x="1102" y="498" width="36" height="44" rx="4" fill="#d9b25a" stroke="#4f3711" stroke-width="3"/>
-        <!-- Wardrobe -->
+        <!-- Locked Wardrobe -->
         <rect x="1080" y="160" width="220" height="270" fill="#2a1b10" stroke="url(#teak)" stroke-width="12"/>
+        <line x1="1190" y1="168" x2="1190" y2="422" stroke="#180e07" stroke-width="5"/>
+        <circle cx="1172" cy="300" r="8" fill="url(#brass)"/>
+        <circle cx="1208" cy="300" r="8" fill="url(#brass)"/>
         <rect x="0" y="0" width="1600" height="900" fill="url(#lampGlow)"/>
         </svg>

@@ -76,6 +76,9 @@
         <!-- Limewashed lintel above the door -->
         <rect x="640" y="112" width="320" height="58" fill="#a8a596" stroke="#59574e" stroke-width="3"/>
         <text x="800" y="149" text-anchor="middle" fill="#6f6d62" font-family="Georgia,serif" font-size="22" letter-spacing="5">HOUSE 9</text>
+        <!-- Surveyor brass plaque along lower veranda step (span hint) -->
+        <rect x="275" y="545" width="170" height="42" rx="4" fill="#3a2f1f" stroke="url(#brass)" stroke-width="3"/>
+        <text x="360" y="572" text-anchor="middle" fill="#d9be7f" font-family="monospace" font-size="14">POST · VERANDA</text>
         <!-- Drafting stool & assignment clipboard -->
         <rect x="1080" y="445" width="250" height="24" fill="url(#teakH)" stroke="#1a0e07" stroke-width="3"/>
         <rect x="1105" y="469" width="20" height="160" fill="url(#teak)"/>

@@ -53,14 +53,18 @@
   <path d="M0 6 Q20 2 40 6 T80 6 M0 16 Q24 20 52 15 T80 17" stroke="#000" stroke-opacity="0.18" fill="none" stroke-width="1"/>
 </pattern>
 </defs>
-        <g font-family="Georgia,serif" font-size="28" font-weight="bold" text-anchor="middle">
-          <rect x="430" y="362" width="102" height="83" rx="8" fill="url(#brass)" stroke="#3d290c" stroke-width="4"/>
-          <text x="481" y="414" fill="#2c1d09">S</text>
-          <rect x="640" y="362" width="102" height="83" rx="8" fill="url(#brass)" stroke="#3d290c" stroke-width="4"/>
-          <text x="691" y="414" fill="#2c1d09">M</text>
-          <rect x="850" y="362" width="102" height="83" rx="8" fill="url(#brass)" stroke="#3d290c" stroke-width="4"/>
-          <text x="901" y="414" fill="#2c1d09">C</text>
-          <rect x="1060" y="362" width="102" height="83" rx="8" fill="url(#brass)" stroke="#3d290c" stroke-width="4"/>
-          <text x="1111" y="414" fill="#2c1d09">L</text>
+        <g font-family="Georgia,serif" text-anchor="middle">
+          <rect x="430" y="352" width="104" height="93" rx="8" fill="url(#brass)" stroke="#3d290c" stroke-width="4"/>
+          <text x="482" y="402" font-size="28" font-weight="bold" fill="#2c1d09">S</text>
+          <text x="482" y="428" font-family="monospace" font-size="14" fill="#3a2810">200g</text>
+          <rect x="640" y="352" width="104" height="93" rx="8" fill="url(#brass)" stroke="#3d290c" stroke-width="4"/>
+          <text x="692" y="402" font-size="28" font-weight="bold" fill="#2c1d09">M</text>
+          <text x="692" y="428" font-family="monospace" font-size="14" fill="#3a2810">400g</text>
+          <rect x="850" y="352" width="104" height="93" rx="8" fill="url(#brass)" stroke="#3d290c" stroke-width="4"/>
+          <text x="902" y="402" font-size="28" font-weight="bold" fill="#2c1d09">C</text>
+          <text x="902" y="428" font-family="monospace" font-size="14" fill="#3a2810">100g</text>
+          <rect x="1060" y="352" width="104" height="93" rx="8" fill="url(#brass)" stroke="#3d290c" stroke-width="4"/>
+          <text x="1112" y="402" font-size="28" font-weight="bold" fill="#2c1d09">L</text>
+          <text x="1112" y="428" font-family="monospace" font-size="14" fill="#3a2810">300g</text>
         </g>
         </svg>

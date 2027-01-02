@@ -53,15 +53,23 @@
   <path d="M0 6 Q20 2 40 6 T80 6 M0 16 Q24 20 52 15 T80 17" stroke="#000" stroke-opacity="0.18" fill="none" stroke-width="1"/>
 </pattern>
 </defs>
-        <g font-family="Georgia,serif" font-size="30" font-weight="bold" text-anchor="middle">
-          <rect x="430" y="352" width="102" height="93" rx="8" fill="url(#brass)" stroke="#ffefa8" stroke-width="4"/>
-          <text x="481" y="408" fill="#231607">C</text>
-          <rect x="640" y="352" width="102" height="93" rx="8" fill="url(#brass)" stroke="#ffefa8" stroke-width="4"/>
-          <text x="691" y="408" fill="#231607">L</text>
-          <rect x="850" y="352" width="102" height="93" rx="8" fill="url(#brass)" stroke="#ffefa8" stroke-width="4"/>
-          <text x="901" y="408" fill="#231607">M</text>
-          <rect x="1060" y="352" width="102" height="93" rx="8" fill="url(#brass)" stroke="#ffefa8" stroke-width="4"/>
-          <text x="1111" y="408" fill="#231607">S</text>
+        <g font-family="Georgia,serif" text-anchor="middle">
+          <rect x="430" y="346" width="104" height="99" rx="8" fill="url(#brass)" stroke="#ffefa8" stroke-width="4"/>
+          <text x="482" y="394" font-size="29" font-weight="bold" fill="#231607">C</text>
+          <text x="482" y="418" font-family="monospace" font-size="14" fill="#3a2810">CARDAMOM</text>
+          <text x="482" y="435" font-family="monospace" font-size="13" fill="#4f3512">100g</text>
+          <rect x="640" y="346" width="104" height="99" rx="8" fill="url(#brass)" stroke="#ffefa8" stroke-width="4"/>
+          <text x="692" y="394" font-size="29" font-weight="bold" fill="#231607">S</text>
+          <text x="692" y="418" font-family="monospace" font-size="14" fill="#3a2810">SAFFRON</text>
+          <text x="692" y="435" font-family="monospace" font-size="13" fill="#4f3512">200g</text>
+          <rect x="850" y="346" width="104" height="99" rx="8" fill="url(#brass)" stroke="#ffefa8" stroke-width="4"/>
+          <text x="902" y="394" font-size="29" font-weight="bold" fill="#231607">L</text>
+          <text x="902" y="418" font-family="monospace" font-size="14" fill="#3a2810">LAVANG</text>
+          <text x="902" y="435" font-family="monospace" font-size="13" fill="#4f3512">300g</text>
+          <rect x="1060" y="346" width="104" height="99" rx="8" fill="url(#brass)" stroke="#ffefa8" stroke-width="4"/>
+          <text x="1112" y="394" font-size="29" font-weight="bold" fill="#231607">M</text>
+          <text x="1112" y="418" font-family="monospace" font-size="14" fill="#3a2810">MACE</text>
+          <text x="1112" y="435" font-family="monospace" font-size="13" fill="#4f3512">400g</text>
         </g>
-        <text x="800" y="330" text-anchor="middle" fill="#ffcf75" font-family="monospace" font-size="14" letter-spacing="2">FOUR TINS — SHIFTED</text>
+        <text x="800" y="324" text-anchor="middle" fill="#ffcf75" font-family="monospace" font-size="14" letter-spacing="2">FOUR TINS — SHIFTED</text>
         </svg>
