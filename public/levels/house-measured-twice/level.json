@@ -727,7 +727,7 @@
       "mode": "numeric",
       "finish": "steel",
       "solution": "320",
-      "prompt": "Subtract the paced sum of the 8 real rooms (11.6 m) from the 1938 deed span (14.8 m). Enter the missing width in centimetres.",
+      "prompt": "Subtract the paced sum of the 8 rooms (from the 1952 revision) from the 1938 deed span. Enter the missing width in centimetres.",
       "onSolve": [
         {
           "type": "setFlag",
@@ -1455,7 +1455,18 @@
               "id": "h-fuse-box-r1"
             },
             {
-              "when": [],
+              "when": [
+                {
+                  "type": "flagEquals",
+                  "flag": "shift_fan",
+                  "value": true
+                },
+                {
+                  "type": "flagEquals",
+                  "flag": "lintel_rubbed",
+                  "value": true
+                }
+              ],
               "then": [
                 {
                   "type": "openPuzzle",
@@ -1463,6 +1474,16 @@
                 }
               ],
               "id": "h-fuse-box-r2"
+            },
+            {
+              "when": [],
+              "then": [
+                {
+                  "type": "showDialogue",
+                  "text": "The brass keypad expects a standby circuit number and the veranda meter tag. Check the lintel outside and revisit this room after taking the fuse slip."
+                }
+              ],
+              "id": "h-fuse-box-r3"
             }
           ],
           "cursor": "gear"
@@ -1670,7 +1691,13 @@
               "id": "h-table-timeline-r1"
             },
             {
-              "when": [],
+              "when": [
+                {
+                  "type": "flagEquals",
+                  "flag": "seen_postcard",
+                  "value": true
+                }
+              ],
               "then": [
                 {
                   "type": "openPuzzle",
@@ -1678,6 +1705,16 @@
                 }
               ],
               "id": "h-table-timeline-r2"
+            },
+            {
+              "when": [],
+              "then": [
+                {
+                  "type": "showDialogue",
+                  "text": "Four chipped plates sit evenly along the table. Check the postcard on the corner first."
+                }
+              ],
+              "id": "h-table-timeline-r3"
             }
           ],
           "cursor": "gear"
@@ -1943,7 +1980,13 @@
               "id": "h-cistern-wall-r1"
             },
             {
-              "when": [],
+              "when": [
+                {
+                  "type": "flagEquals",
+                  "flag": "shift_rope",
+                  "value": true
+                }
+              ],
               "then": [
                 {
                   "type": "openPuzzle",
@@ -1951,6 +1994,16 @@
                 }
               ],
               "id": "h-cistern-wall-r2"
+            },
+            {
+              "when": [],
+              "then": [
+                {
+                  "type": "showDialogue",
+                  "text": "The limewash wall is thick and damp. Inspect the rain ledger and come back to see which knot mark lines up."
+                }
+              ],
+              "id": "h-cistern-wall-r3"
             }
           ],
           "cursor": "gear"
@@ -2107,7 +2160,13 @@
               "id": "h-map-tube-r1"
             },
             {
-              "when": [],
+              "when": [
+                {
+                  "type": "flagEquals",
+                  "flag": "shift_tins",
+                  "value": true
+                }
+              ],
               "then": [
                 {
                   "type": "openPuzzle",
@@ -2115,6 +2174,16 @@
                 }
               ],
               "id": "h-map-tube-r2"
+            },
+            {
+              "when": [],
+              "then": [
+                {
+                  "type": "showDialogue",
+                  "text": "The brass rings on the map tube won't budge yet. Check the timber invoice and come back to inspect the shelf tins."
+                }
+              ],
+              "id": "h-map-tube-r3"
             }
           ],
           "cursor": "gear"
@@ -2179,7 +2248,7 @@
             },
             {
               "type": "showDialogue",
-              "text": "Someone swapped the 1938 blueprint for a pencilled 1952 revision showing the eight real rooms total 11.6 m."
+              "text": "Someone swapped the 1938 blueprint for a pencilled 1952 revision listing all eight paced room widths: 2.1, 1.4, 1.8, 1.5, 1.0, 1.4, 1.1, and 1.3 m."
             }
           ],
           "id": "study-enter-1"
@@ -2225,7 +2294,17 @@
               "id": "h-blueprint-desk-r1"
             },
             {
-              "when": [],
+              "when": [
+                {
+                  "type": "flagEquals",
+                  "flag": "shift_blueprint",
+                  "value": true
+                },
+                {
+                  "type": "hasItem",
+                  "itemId": "deed_1938"
+                }
+              ],
               "then": [
                 {
                   "type": "openPuzzle",
@@ -2233,6 +2312,16 @@
                 }
               ],
               "id": "h-blueprint-desk-r2"
+            },
+            {
+              "when": [],
+              "then": [
+                {
+                  "type": "showDialogue",
+                  "text": "The 1938 blueprint sits pinned to the desk, but I need the original deed from the Pantry and the 1952 revision before I can subtract."
+                }
+              ],
+              "id": "h-blueprint-desk-r3"
             }
           ],
           "cursor": "gear"
