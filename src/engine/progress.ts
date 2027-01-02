@@ -23,7 +23,8 @@ export function restore(raw: unknown, level: LevelDefinition): Progress | null {
   const flags = Object.fromEntries(Object.entries(obj(p.flags)).filter(([, v]) => ['boolean', 'number', 'string'].includes(typeof v))) as PlayState['flags'];
   const found = Object.entries(obj(p.found)).flatMap(([id, ids]) => {
     const z = puzzles.get(id);
-    return z?.type === 'clutter' ? [[id, list(ids).filter((t) => z.targets.some((x) => x.id === t))] as const] : [];
+    const parts = z?.type === 'clutter' ? z.targets : z?.type === 'rub' ? z.spots : z?.type === 'tell' ? z.steps : null;
+    return parts ? [[id, list(ids).filter((t) => parts.some((x) => x.id === t))] as const] : [];
   });
   const placed = Object.entries(obj(p.placed)).flatMap(([id, board]) => {
     const z = puzzles.get(id);
@@ -31,6 +32,7 @@ export function restore(raw: unknown, level: LevelDefinition): Progress | null {
   });
   const viewId = level.views.some((v) => v.id === p.viewId) ? p.viewId : level.startView;
   const journal = list(p.journal).filter((id) => level.journal.clues.some((c) => c.id === id));
+  const hintIds = new Set(level.hints.map((hint) => hint.id));
   return {
     play: {
       viewId, visited: [...new Set([level.startView, ...list(p.visited).filter((id) => level.views.some((v) => v.id === id)), viewId])],
@@ -41,7 +43,7 @@ export function restore(raw: unknown, level: LevelDefinition): Progress | null {
       placed: Object.fromEntries(placed) as PlayState['placed'], chapter: level.chapters.some((c) => c.id === p.chapter) ? (p.chapter as string) : null,
     },
     elapsed: typeof saved.elapsed === 'number' && saved.elapsed >= 0 ? saved.elapsed : 0,
-    hintsUsed: Object.fromEntries(Object.entries(obj(saved.hintsUsed)).filter(([, v]) => v === 1 || v === 2)) as Progress['hintsUsed'],
+    hintsUsed: Object.fromEntries(Object.entries(obj(saved.hintsUsed)).filter(([id, v]) => hintIds.has(id) && (v === 1 || v === 2))) as Progress['hintsUsed'],
     unread: list(saved.unread).filter((id) => journal.includes(id)),
   };
 }
@@ -54,12 +56,46 @@ export function hasStarted(play: PlayState, level: LevelDefinition): boolean {
 }
 
 // Storage can be blocked or full. The game still works, it just forgets.
-export function readProgress(key: string, level: LevelDefinition): Progress | null {
-  try { return restore(JSON.parse(localStorage.getItem(name(key)) ?? 'null'), level); } catch { return null; }
+function decode(raw: string | null, level: LevelDefinition) {
+  try { return restore(JSON.parse(raw ?? 'null'), level); } catch { return null; }
 }
-export function writeProgress(key: string, p: Progress): void {
-  try { localStorage.setItem(name(key), JSON.stringify({ v: VERSION, ...p })); } catch { /* see above */ }
+
+const checkpoint = (p: Progress | null) => p && JSON.stringify([p.play, p.hintsUsed, p.unread]);
+
+/** Each tab may update only the checkpoint it opened or last saved. Clock ticks
+ * alone must not prevent a second tab from making the next real move. */
+export function openProgress(key: string, level: LevelDefinition) {
+  const slot = name(key);
+  let previous: string | null = null;
+  try { previous = localStorage.getItem(slot); } catch { /* storage is optional */ }
+  const from = decode(previous, level);
+  let elapsed = from?.elapsed ?? 0;
+  let stale = false;
+  return {
+    from: from && hasStarted(from.play, level) ? from : null,
+    commit(next: Progress | null) {
+      if (stale) return false;
+      try {
+        const current = localStorage.getItem(slot);
+        if (current !== previous) {
+          const other = decode(current, level);
+          if (checkpoint(other) !== checkpoint(decode(previous, level))) {
+            stale = true;
+            return false;
+          }
+          elapsed = other?.elapsed ?? 0;
+        }
+        elapsed = next ? Math.max(next.elapsed, elapsed) : 0;
+        const raw = next && JSON.stringify({ v: VERSION, ...next, elapsed });
+        if (raw === null) localStorage.removeItem(slot);
+        else localStorage.setItem(slot, raw);
+        previous = raw;
+      } catch { /* Storage is optional. Keep playing if it is blocked or full. */ }
+      return true;
+    },
+  };
 }
+
 export function clearProgress(key: string): void {
   try { localStorage.removeItem(name(key)); } catch { /* see above */ }
 }
